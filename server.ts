@@ -64,7 +64,7 @@ async function startServer() {
               content: `What are the latest updates, key focus areas, or exam changes regarding the ${certificationName} certification exam? Provide a brief, 2-3 sentence summary.`,
             },
           ],
-          model: "llama-3.1-8b-instant",
+          model: "openai/gpt-oss-20b",
         });
 
         const text = completion.choices[0]?.message?.content?.trim();
@@ -199,11 +199,9 @@ ${excludeInstruction}`,
 
     if (process.env.GROQ_API_KEY) {
       const groqModels = [
-        "llama-3.3-70b-versatile",
-        "llama-3.1-8b-instant",
-        "gemma2-9b-it",
-        "llama3-70b-8192",
-        "llama3-8b-8192",
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.8-27b",
       ];
 
       for (const modelName of groqModels) {
