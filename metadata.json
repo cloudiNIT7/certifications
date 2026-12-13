@@ -1,0 +1,8 @@
+{
+  "name": "Certification",
+  "description": "Unlock your potential with vins cloud Certification! Explore professional training paths, get latest exam updates via AI-powered search, and master IT certification exams with high-quality practice questions and verified results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
